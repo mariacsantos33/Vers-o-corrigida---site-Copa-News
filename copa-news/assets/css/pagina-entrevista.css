@@ -1,0 +1,741 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:'Montserrat', sans-serif;
+    background:#f5f5f5;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    background:#006633;
+    border-bottom:4px solid #F7CF07;
+
+    padding:25px 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    flex-wrap:wrap;
+    gap:30px;
+
+    position:relative;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:75px;
+}
+
+.texto-logo h1{
+    color:white;
+    font-size:50px;
+    line-height:0.9;
+}
+
+.texto-logo h2{
+    color:white;
+    font-size:60px;
+    line-height:0.9;
+}
+
+.texto-logo p{
+    color:white;
+    font-size:16px;
+}
+
+.links{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    gap:35px;
+}
+
+.redes{
+    display:flex;
+    gap:15px;
+}
+
+.redes img{
+    width:30px;
+    transition:0.3s;
+}
+
+.redes img:hover{
+    transform:scale(1.1);
+}
+
+.menu ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.menu a{
+    color:white;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#F7CF07;
+}
+
+.inicio{
+    background:#F7CF07;
+    color:#006633 !important;
+
+    padding:10px 18px;
+    border-radius:8px;
+}
+
+.inicio:hover{
+    background:white;
+}
+
+/* ===== BANNER ===== */
+
+.banner{
+    position:relative;
+    min-height:700px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding:80px;
+
+    color:white;
+}
+
+.ney{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-2;
+}
+
+.banner::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.35);
+    z-index:-1;
+}
+
+.banner button{
+    width:fit-content;
+
+    background:#F7CF07;
+
+    padding:14px 24px;
+
+    border-radius:8px;
+
+    margin-bottom:25px;
+
+    transition:0.3s;
+}
+
+.banner button:hover{
+    transform:translateY(-3px);
+}
+
+.banner button a{
+    color:#006633;
+    font-weight:700;
+}
+
+.texto-neymar-banner h3{
+    font-size:70px;
+    line-height:1;
+}
+
+.texto-neymar-banner p{
+    max-width:700px;
+
+    margin-top:20px;
+
+    font-size:22px;
+    line-height:1.5;
+}
+
+.infos-autor{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-top:30px;
+}
+
+.infos-autor img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+/* ===== RESUMO ===== */
+
+.resumo-entrevista{
+    width:90%;
+    max-width:1300px;
+
+    margin:50px auto;
+
+    border:1px solid #ddd;
+
+    padding:30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:30px;
+
+    border-radius:15px;
+
+    background:white;
+}
+
+.aspas{
+    width:70px;
+}
+
+.resumo-entrevista-texto{
+    flex:1;
+}
+
+.resumo-entrevista h4{
+    color:#006633;
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.resumo-entrevista-texto p{
+    line-height:1.7;
+    font-size:18px;
+}
+
+.video-entrevista{
+    background:#006633;
+    color:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    width:100%;
+    max-width:500px;
+}
+
+.video-entrevista p{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+/* ===== MAIN ===== */
+
+main{
+    padding:60px;
+}
+
+.conteudo-entrevista{
+    display:flex;
+    gap:50px;
+    align-items:flex-start;
+}
+
+.entrevista-textos{
+    width:55%;
+
+    display:flex;
+    flex-direction:column;
+    gap:35px;
+}
+
+.entrevista-pt1,
+.entrevista-pt2,
+.entrevista-pt3,
+.entrevista-pt4{
+    border-left:6px solid #006633;
+    padding-left:20px;
+}
+
+.entrevista-textos h5{
+    color:#006633;
+    font-size:26px;
+    margin-bottom:15px;
+    line-height:1.4;
+}
+
+.entrevista-textos p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.imagens-entrevista{
+    width:45%;
+    position:relative;
+}
+
+.img-principal{
+    width:100%;
+    border-radius:15px;
+}
+
+.aspas-frase{
+    position:absolute;
+    top:30px;
+    left:30px;
+
+    width:60px;
+}
+
+.frase-neymar{
+    position:absolute;
+
+    top:60px;
+    left:100px;
+
+    color:white;
+
+    font-size:22px;
+    font-weight:800;
+
+    max-width:400px;
+}
+
+.nome-neymar{
+    position:absolute;
+
+    top:320px;
+    left:100px;
+
+    color:#F7CF07;
+
+    font-size:24px;
+    font-weight:700;
+}
+
+.trio-imgs-entrevista{
+    display:flex;
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.trio-imgs-entrevista img{
+    width:33%;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.trio-imgs-entrevista img:hover{
+    transform:scale(1.03);
+}
+
+/* ===== MAIS ENTREVISTAS ===== */
+
+.mais-entrevistas{
+    margin-top:100px;
+
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.title-entrevistas{
+    width:100%;
+
+    font-size:40px;
+    font-weight:800;
+
+    color:#17304B;
+}
+
+.card-entrevista{
+    width:30%;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card-entrevista:hover{
+    transform:translateY(-8px);
+}
+
+.card-entrevista img{
+    width:100%;
+    border-radius:15px;
+}
+
+.titulo-entrevista{
+    font-size:22px;
+    font-weight:700;
+    line-height:1.4;
+}
+
+/* ===== FOOTER ===== */
+
+.rodape{
+    background-color:#006633;
+
+    padding:60px;
+
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.logo-rodape{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-rodape img{
+    width:80px;
+}
+
+.rodape .texto-logo h1{
+    font-size:48px;
+}
+
+.sobre,
+.navegacao,
+.siga{
+    max-width:300px;
+}
+
+.sobre h3,
+.navegacao h3,
+.siga h3{
+    color:#E4E4E4;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.sobre p{
+    color:#E4E4E4;
+    line-height:1.7;
+    font-size:17px;
+}
+
+.navegacao{
+    display:flex;
+    flex-direction:column;
+}
+
+.navegacao a{
+    color:#E4E4E4;
+    margin-bottom:12px;
+    font-size:17px;
+    transition:0.3s;
+}
+
+.navegacao a:hover{
+    color:#F7CF07;
+}
+
+.icones{
+    display:flex;
+    gap:15px;
+}
+
+.icones img{
+    width:35px;
+    transition:0.3s;
+}
+
+.icones img:hover{
+    transform:scale(1.1);
+}
+
+.direitos{
+    background-color:#006633;
+    border-top:1px solid rgba(255,255,255,0.2);
+
+    padding:20px;
+
+    text-align:center;
+
+    color:#E4E4E4;
+    font-size:15px;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media(max-width:1200px){
+
+    .texto-neymar-banner h3{
+        font-size:55px;
+    }
+
+    .conteudo-entrevista{
+        flex-direction:column;
+    }
+
+    .entrevista-textos,
+    .imagens-entrevista{
+        width:100%;
+    }
+
+    .card-entrevista{
+        width:47%;
+    }
+}
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+
+        padding:25px 20px;
+    }
+
+    .links{
+        align-items:center;
+        width:100%;
+    }
+
+    .menu ul{
+        justify-content:center;
+        gap:15px;
+    }
+
+    .banner{
+        padding:40px 25px;
+        min-height:600px;
+    }
+
+    .texto-neymar-banner h3{
+        font-size:42px;
+    }
+
+    .texto-neymar-banner p{
+        font-size:18px;
+    }
+
+    .resumo-entrevista{
+        flex-direction:column;
+        width:95%;
+    }
+
+    main{
+        padding:35px 20px;
+    }
+
+    .entrevista-textos h5{
+        font-size:22px;
+    }
+
+    .entrevista-textos p{
+        font-size:18px;
+    }
+
+    .frase-neymar{
+        font-size:18px;
+        left:40px;
+        top:50px;
+        max-width:300px;
+    }
+
+    .nome-neymar{
+        left:40px;
+        top:250px;
+    }
+
+    .card-entrevista{
+        width:100%;
+    }
+
+    .rodape{
+        flex-direction:column;
+        padding:40px 25px;
+    }
+}
+
+@media(max-width:600px){
+
+    .logo{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .logo img{
+        width:60px;
+    }
+
+    .texto-logo h1{
+        font-size:32px;
+    }
+
+    .texto-logo h2{
+        font-size:40px;
+    }
+
+    .texto-logo p{
+        font-size:12px;
+    }
+
+    .menu ul li a{
+        font-size:14px;
+    }
+
+    .inicio{
+        padding:7px 12px;
+    }
+
+    .redes{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .banner{
+        min-height:500px;
+    }
+
+    .texto-neymar-banner h3{
+        font-size:30px;
+    }
+
+    .texto-neymar-banner p{
+        font-size:15px;
+        line-height:1.6;
+    }
+
+    .infos-autor{
+        gap:10px;
+    }
+
+    .infos-autor p{
+        font-size:14px;
+    }
+
+    .aspas{
+        width:50px;
+    }
+
+    .resumo-entrevista{
+        padding:20px;
+    }
+
+    .resumo-entrevista h4{
+        font-size:18px;
+    }
+
+    .resumo-entrevista-texto p{
+        font-size:15px;
+    }
+
+    .video-entrevista{
+        padding:15px;
+    }
+
+    .entrevista-textos h5{
+        font-size:18px;
+    }
+
+    .entrevista-textos p{
+        font-size:15px;
+    }
+
+    .frase-neymar{
+        position:static;
+        color:#17304B;
+        margin-top:20px;
+        max-width:100%;
+    }
+
+    .nome-neymar{
+        position:static;
+        margin-top:10px;
+    }
+
+    .aspas-frase{
+        display:none;
+    }
+
+    .trio-imgs-entrevista{
+        flex-direction:column;
+    }
+
+    .trio-imgs-entrevista img{
+        width:100%;
+    }
+
+    .title-entrevistas{
+        font-size:28px;
+    }
+
+    .titulo-entrevista{
+        font-size:18px;
+    }
+
+    .logo-rodape{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .logo-rodape img{
+        width:65px;
+    }
+
+    .rodape .texto-logo h1{
+        font-size:36px;
+    }
+
+    .sobre h3,
+    .navegacao h3,
+    .siga h3{
+        font-size:20px;
+    }
+
+    .sobre p,
+    .navegacao a{
+        font-size:15px;
+    }
+
+    .direitos{
+        font-size:13px;
+        padding:15px;
+    }
+}
